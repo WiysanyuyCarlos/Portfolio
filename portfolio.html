@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Wiysanyuy Carlos - Explore video editing reels, anime edits, promotional content, and software engineering projects." />
+  <meta property="og:title" content="Portfolio | Wiysanyuy Carlos" />
+  <meta property="og:description" content="Selected works in video editing and software development." />
+  <meta property="og:type" content="website" />
+  <title>Portfolio | Wiysanyuy Carlos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Wiysanyuy Carlos</a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Portfolio Hero -->
+    <section class="section-bg portfolio-hero reveal" data-delay="80">
+      <div class="bubble-wrap" aria-hidden="true">
+        <span class="bubble bubble-1"></span>
+        <span class="bubble bubble-2"></span>
+        <span class="bubble bubble-3"></span>
+        <span class="bubble bubble-4"></span>
+        <span class="bubble bubble-5"></span>
+      </div>
+      <div class="container">
+        <div class="section-heading reveal" data-delay="140">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Featured Work &amp; Projects</h2>
+          <p>Explore selected video editing productions, promotional edits, and engineering software projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Editing Showcase -->
+    <section class="section-light reveal" data-delay="180">
+      <div class="container">
+        <div class="split-grid reveal" data-delay="240">
+          <div>
+            <h3>Video Editing &amp; Motion</h3>
+            <p>Junior Video Editor focused on high-engagement social media content, promotional business campaigns, event montages, anime edits, and YouTube storytelling.</p>
+            <ul class="project-list">
+              <li>Passionate about transforming raw footage into high-retention narratives</li>
+              <li>Experienced editing for TikTok, YouTube, Reels, and promotional media</li>
+              <li>Skilled in DaVinci Resolve color correction, audio design, keyframing, and subtitles</li>
+            </ul>
+
+            <article class="project-card reveal" data-delay="300" style="margin-top: 1.5rem;">
+              <h4>Freelance Video Editor</h4>
+              <p>Edited promotional videos for businesses to accelerate social media reach, customer engagement, and conversion.</p>
+            </article>
+
+            <article class="project-card reveal" data-delay="360">
+              <h4>Short-Form &amp; Social Content</h4>
+              <p>Crafted TikTok and YouTube edits utilizing dynamic subtitle pacing, smooth kinetic transitions, and SFX targeted at peak viewer retention.</p>
+            </article>
+
+            <article class="project-card reveal" data-delay="420">
+              <h4>Tools &amp; Pipeline</h4>
+              <p>Proficient in DaVinci Resolve, Adobe After Effects (intermediate), CapCut Desktop, audio balance/mastering, pacing psychology, and visual grading.</p>
+            </article>
+
+            <article class="project-card reveal" data-delay="480">
+              <h4>Key Milestones</h4>
+              <ul class="project-list">
+                <li>15+ published short-form edits with measurable viewer retention improvements</li>
+                <li>Proven capability in pacing, sound design, and narrative coherence</li>
+                <li>Actively taking on freelance projects and creative collaborations</li>
+              </ul>
+            </article>
+          </div>
+
+          <div>
+            <!-- Category Filter Tabs -->
+            <div class="filter-tabs reveal" data-delay="260">
+              <button class="filter-btn active" data-filter="all">All Edits (9)</button>
+              <button class="filter-btn" data-filter="anime">Anime Edits (3)</button>
+              <button class="filter-btn" data-filter="promo">Promotional &amp; Event (4)</button>
+              <button class="filter-btn" data-filter="narrative">Cinematic &amp; Story (2)</button>
+            </div>
+
+            <!-- Media Gallery -->
+            <div class="media-gallery">
+              <article class="project-card media-card reveal" data-type="video" data-category="anime" data-genre="Anime Action Montage" data-src="videos/Bleach%20edit.mp4" data-title="Bleach: Thousand-Year Blood War Edit" data-tools="DaVinci Resolve, Beat Syncing, Color Grading, 1080p 24fps" data-desc="A high-intensity anime montage emphasizing precision sword clash timing, dark color styling, and audio-reactive impact. Features rhythmic pacing synchronized with bass drops and dramatic anime eclipse transitions." data-delay="300">
+                <div class="media-preview-wrap">
+                  <video preload="metadata" playsinline muted>
+                    <source src="https://res.cloudinary.com/cxaf8jbu/video/upload/v1788964476/Bleach_edit.mp4" type="video/mp4" />
+                  </video>
+                  <div class="play-overlay">
+                    <div class="play-icon-bubble" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    </div>
+                    <span class="play-hint">Watch &amp; Details</span>
+                  </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                  <h4>Bleach Edit</h4>
+                  <span class="item-label" style="margin-bottom:0;">Anime</span>
+                </div>
+                <p>A high-intensity anime montage emphasizing precision sword clash timing, dark color styling, and audio-reactive impact.</p>
+              </article>
+
+              <article class="project-card media-card reveal" data-type="video" data-category="narrative" data-genre="Cinematic Action Edit" data-src="videos/aqua.mp4" data-title="Aquaman &amp; Black Manta Cinematic Edit" data-tools="DaVinci Resolve, Cinematic SFX, Dynamic Contrast, 1080p" data-desc="A cinematic live-action montage focused on dramatic contrast, atmospheric color grading, and heavy sound effects. Showcases pacing tension between Black Manta's subterranean pursuit and high-impact action." data-delay="340">
+                <div class="media-preview-wrap">
+                  <video preload="metadata" playsinline muted>
+                    <source src="https://res.cloudinary.com/cxaf8jbu/video/upload/v1788964289/aqua.mp4" type="video/mp4" />
+                  </video>
+                  <div class="play-overlay">
+                    <div class="play-icon-bubble" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    </div>
+                    <span class="play-hint">Watch &amp; Details</span>
+                  </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                  <h4>Aquaman &amp; Manta Edit</h4>
+                  <span class="item-label" style="margin-bottom:0;">Cinematic</span>
+                </div>
+                <p>A cinematic live-action montage focused on dramatic contrast, atmospheric color grading, and heavy sound effects.</p>
+              </article>
+
+              <article class="project-card media-card reveal" data-type="video" data-category="promo" data-genre="Event Recap / Social Reel" data-src="videos/conference%20edit.mp4" data-title="Conference &amp; Event Promo Reel" data-tools="DaVinci Resolve, 9:16 Vertical Reel, Speed Ramping, Event Energy" data-desc="A fast-paced 9:16 vertical recap reel edited for high event engagement. Highlights venue atmosphere, dynamic speed ramping, and punchy transitions tailored for Instagram Reels and TikTok." data-delay="380">
+                <div class="media-preview-wrap">
+                  <video preload="metadata" playsinline muted>
+                    <source src="https://res.cloudinary.com/cxaf8jbu/video/upload/v1788964075/conference_edit.mp4" type="video/mp4" />
+                  </video>
+                  <div class="play-overlay">
+                    <div class="play-icon-bubble" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    </div>
+                    <span class="play-hint">Watch &amp; Details</span>
+                  </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                  <h4>Conference Promo Reel</h4>
+                  <span class="item-label" style="margin-bottom:0;">Event Promo</span>
+                </div>
+                <p>A fast-paced 9:16 vertical recap reel edited for event energy, featuring live venue cuts and modern social pacing.</p>
+              </article>
+
+              <article class="project-card media-card reveal" data-type="video" data-category="promo" data-genre="Social Creator Reel" data-src="videos/lidi.mp4" data-title="Creator Talking-Head Showcase" data-tools="DaVinci Resolve, Audio Mastering, Seamless Cuts, 9:16 Short-Form" data-desc="A vertical creator edit with clean audio mastering, seamless cuts, and visual retention techniques tailored for social audiences. Features noise reduction, jump-cut pacing, and vocal clarity." data-delay="420">
+                <div class="media-preview-wrap">
+                  <video preload="metadata" playsinline muted>
+                    <source src="videos/lidi.mp4" type="video/mp4" />
+                  </video>
+                  <div class="play-overlay">
+                    <div class="play-icon-bubble" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    </div>
+                    <span class="play-hint">Watch &amp; Details</span>
+                  </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                  <h4>Social Creator Reel</h4>
+                  <span class="item-label" style="margin-bottom:0;">Short-Form</span>
+                </div>
+                <p>A vertical creator edit with clean audio mastering, seamless cuts, and visual retention techniques tailored for social audiences.</p>
+              </article>
+
+              <article class="project-card media-card reveal" data-type="video" data-category="anime" data-genre="Anime Montage" data-src="videos/aniplex%20edit.mp4" data-title="Aniplex Anime Montage" data-tools="After Effects &amp; Resolve, Beat Syncing, Color Correction, Motion Flow" data-desc="An anime-inspired montage featuring sharp beat syncing, vibrant color grading, and energetic transitions that keep the visuals continuously driving forward." data-delay="460">
+                <div class="media-preview-wrap">
+                  <video preload="metadata" playsinline muted>
+                    <source src="https://res.cloudinary.com/cxaf8jbu/video/upload/v1788964181/aniplex_edit.mp4" type="video/mp4" />
+                  </video>
+                  <div class="play-overlay">
+                    <div class="play-icon-bubble" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    </div>
+                    <span class="play-hint">Watch &amp; Details</span>
+                  </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                  <h4>Aniplex Edit</h4>
+                  <span class="item-label" style="margin-bottom:0;">Anime</span>
+                </div>
+                <p>An anime-inspired montage featuring sharp beat syncing, vibrant color grading, and energetic transitions.</p>
+              </article>
+
+              <article class="project-card media-card reveal" data-type="video" data-category="promo" data-genre="Promotional Showcase" data-src="videos/correction_fixed.mp4" data-title="Correction Showcase Edit" data-tools="DaVinci Resolve, Motion Transitions, Sound Design, Color Timing" data-desc="A refined correction-style showcase with clean wipes, subtle sound design, and an intentional narrative arc designed to demonstrate before-and-after workflow precision." data-delay="500">
+                <div class="media-preview-wrap">
+                  <video preload="metadata" playsinline muted>
+                    <source src="https://res.cloudinary.com/cxaf8jbu/video/upload/v1788964567/correction_fixed.mp4" type="video/mp4" />
+                  </video>
+                  <div class="play-overlay">
+                    <div class="play-icon-bubble" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    </div>
+                    <span class="play-hint">Watch &amp; Details</span>
+                  </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                  <h4>Correction Edit</h4>
+                  <span class="item-label" style="margin-bottom:0;">Promotional</span>
+                </div>
+                <p>A refined correction-style showcase with clean wipes, sound design, and an intentional narrative arc.</p>
+              </article>
+
+              <article class="project-card media-card reveal" data-type="video" data-category="anime" data-genre="High-Energy Anime Edit" data-src="videos/fire%20force%20edit.mp4" data-title="Fire Force Action Edit" data-tools="DaVinci Resolve, Bass Accents, Kinetic Impact, 1080p" data-desc="A high-octane action sequence built around rhythmic impact cuts, heavy bass accents, and visual power, amplifying the kinetic energy of fight choreography." data-delay="540">
+                <div class="media-preview-wrap">
+                  <video preload="metadata" playsinline muted>
+                    <source src="https://res.cloudinary.com/cxaf8jbu/video/upload/v1788964247/fire_force_edit.mp4" type="video/mp4" />
+                  </video>
+                  <div class="play-overlay">
+                    <div class="play-icon-bubble" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    </div>
+                    <span class="play-hint">Watch &amp; Details</span>
+                  </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                  <h4>Fire Force Edit</h4>
+                  <span class="item-label" style="margin-bottom:0;">Anime</span>
+                </div>
+                <p>A high-octane action sequence built around rhythmic impact cuts, heavy bass accents, and visual power.</p>
+              </article>
+
+              <article class="project-card media-card reveal" data-type="video" data-category="promo" data-genre="Commercial Brand Intro" data-src="videos/fiverr%20intro%20video.mp4" data-title="Freelance Service Brand Intro" data-tools="After Effects &amp; Resolve, Motion Typography, Branding, Audio Balancing" data-desc="A concise brand intro crafted to present freelance video editing and production services with clear typography, professional pacing, and polished motion branding." data-delay="580">
+                <div class="media-preview-wrap">
+                  <video preload="metadata" playsinline muted>
+                    <source src="https://res.cloudinary.com/cxaf8jbu/video/upload/v1788964371/fiverr_intro_video.mp4" type="video/mp4" />
+                  </video>
+                  <div class="play-overlay">
+                    <div class="play-icon-bubble" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    </div>
+                    <span class="play-hint">Watch &amp; Details</span>
+                  </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                  <h4>Fiverr Intro Video</h4>
+                  <span class="item-label" style="margin-bottom:0;">Promotional</span>
+                </div>
+                <p>A concise brand intro crafted to present freelance services with clear typography, pacing, and polish.</p>
+              </article>
+
+              <article class="project-card media-card reveal" data-type="video" data-category="narrative" data-genre="Story / Narrative Edit" data-src="videos/vinland%20edit.mp4" data-title="Vinland Saga Narrative Edit" data-tools="DaVinci Resolve, Atmospheric Audio, Emotional Pacing, Color Tone" data-desc="An emotive character study blending subtle pacing, atmospheric soundscapes, and thoughtful sequencing, capturing emotional depth and character journey." data-delay="620">
+                <div class="media-preview-wrap">
+                  <video preload="metadata" playsinline muted>
+                    <source src="https://res.cloudinary.com/cxaf8jbu/video/upload/v1788964073/vinland_edit.mp4" type="video/mp4" />
+                  </video>
+                  <div class="play-overlay">
+                    <div class="play-icon-bubble" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                    </div>
+                    <span class="play-hint">Watch &amp; Details</span>
+                  </div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                  <h4>Vinland Edit</h4>
+                  <span class="item-label" style="margin-bottom:0;">Narrative</span>
+                </div>
+                <p>An emotive character study blending subtle pacing, atmospheric soundscapes, and thoughtful sequencing.</p>
+              </article>
+            </div>
+
+            <!-- Video Modal Viewer & Information Popup -->
+            <div class="media-modal" id="mediaModal" aria-hidden="true" role="dialog" aria-modal="true">
+              <div class="media-modal-dialog">
+                <button class="media-modal-close" type="button" aria-label="Close modal">&times;</button>
+                <div class="media-modal-body"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Software Engineering Section -->
+    <section class="section-dark reveal" data-delay="240">
+      <div class="container">
+        <div class="split-grid reverse-grid reveal" data-delay="300">
+          <div class="resume-sidebar">
+            <article class="resume-summary project-card light-card">
+              <p class="eyebrow">Software Engineering</p>
+              <h3>Resume Snapshot</h3>
+              <p>Computer Engineering student at the University of Bamenda with a strong passion for full-stack engineering, databases, system programming, AI/ML, and IoT systems.</p>
+              <a href="Wiysanyuy Carlos.pdf" class="btn btn-primary cv-btn" target="_blank" rel="noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                Download CV
+              </a>
+              <div class="skill-chips">
+                <span class="skill-chip lang">Python</span>
+                <span class="skill-chip lang">C/C++</span>
+                <span class="skill-chip lang">JavaScript</span>
+                <span class="skill-chip lang">PHP</span>
+                <span class="skill-chip db-tool">MySQL</span>
+                <span class="skill-chip db-tool">MongoDB</span>
+              </div>
+            </article>
+
+            <article class="resume-summary project-card light-card">
+              <h4>Academic Background</h4>
+              <p><strong>B.Eng. in Computer Engineering</strong><br />University of Bamenda<br />Expected Graduation: 2028</p>
+              <ul class="project-list">
+                <li>Programming Fundamentals &amp; OOP</li>
+                <li>Data Structures &amp; Algorithms</li>
+                <li>Embedded &amp; Control Systems</li>
+                <li>System Programming &amp; Architecture</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="resume-timeline">
+            <div class="resume-line"></div>
+            <article class="resume-item project-card light-card reveal" data-delay="300">
+              <span class="item-label">Full-Stack Web App</span>
+              <h4>CulturePass Douala &bull; Cultural Festivals &amp; Hospitality Portal</h4>
+              <p><strong>CulturePass</strong> &bull; August 2026</p>
+              <p>A comprehensive cultural discovery and digital ticketing portal built for Cameroon's coastal Sawa water heritage, Bamoun royal dynasties, vetted hospitality stays, and verified digital passes with anti-counterfeit QR security.</p>
+              <ul class="project-list">
+                <li>Spotlight feature for the Ngondo Water Divinity Festival with integrated pass booking</li>
+                <li>Multi-currency pricing engine (XAF FCFA) and interactive lore &amp; geographic guide</li>
+                <li>Modern dark-mode UI with accessible responsive navigation and local audio guides</li>
+              </ul>
+              <img src="images/culturepass-douala.png" alt="CulturePass Douala web application interface" class="project-banner" loading="lazy" />
+            </article>
+
+            <article class="resume-item project-card light-card reveal" data-delay="340">
+              <span class="item-label">Python &bull; Flask &bull; REST API</span>
+              <h4>FestivalFinder &bull; Event Ticketing &amp; Payment Engine</h4>
+              <p><strong>Python &bull; Flask &bull; VS Code</strong> &bull; September 2026</p>
+              <p>Full-stack event discovery system and dev challenge platform featuring a robust Python backend with modular route architecture, checkout flows, and payment simulations.</p>
+              <ul class="project-list">
+                <li>Modular Flask architecture with application factory pattern (<code>create_app</code>) and admin management</li>
+                <li>Dedicated real-time payment processing (<code>/payment/process</code>, <code>/payment/return</code>, sandbox simulation)</li>
+                <li>REST API endpoints (<code>/api/events/</code>, <code>/api/auth/me</code>) and internationalization (<code>i18n.js</code>)</li>
+              </ul>
+              <img src="images/festivalfinder-backend.png" alt="FestivalFinder web application and Python backend in VS Code" class="project-banner" loading="lazy" />
+            </article>
+
+            <article class="resume-item project-card light-card reveal" data-delay="380">
+              <span class="item-label">Experience</span>
+              <h4>IT Support &amp; Web Intern</h4>
+              <p><strong>Clings-Tech</strong> &bull; August 2025 &ndash; September 2025</p>
+              <p>Coordinated technical workflows, contributed to backend development, and engaged directly with local agricultural vendors to identify operational friction in direct-to-consumer sales.</p>
+            </article>
+
+            <article class="resume-item project-card light-card reveal" data-delay="420">
+              <span class="item-label">Web Project</span>
+              <h4>Farm to Market System</h4>
+              <p>Engineered a direct agricultural marketplace connecting local farmers with consumers, built with HTML5, CSS3, PHP, JavaScript, and MySQL (XAMPP).</p>
+              <ul class="project-list">
+                <li>Dual portal architecture: farmer vendor interface and consumer purchasing client</li>
+                <li>Administrative dashboard with real-time inventory and database control</li>
+                <li>Improved price visibility, reducing intermediary markup for farmers</li>
+              </ul>
+              <div class="project-image-grid">
+                <img src="images/pdf-extract/page_3_1.jpeg" alt="Farm to Market login and registration screens" class="project-image" loading="lazy" />
+                <img src="images/pdf-extract/page_4_2.png" alt="Farm to Market customer catalog interface" class="project-image" loading="lazy" />
+                <img src="images/pdf-extract/page_4_4.png" alt="Farm to Market administrative control panel" class="project-image" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="resume-item project-card light-card reveal" data-delay="480">
+              <span class="item-label">Software Project</span>
+              <h4>Modular Calculator Application</h4>
+              <p>Developed a versatile command-line and logic-driven calculator in Python supporting standard arithmetic and advanced numerical calculations with clean error handling.</p>
+              <div class="project-image-grid">
+                <img src="images/pdf-extract/page_5_1.png" alt="Python calculator code implementation" class="project-image" loading="lazy" />
+                <img src="images/pdf-extract/page_5_2.png" alt="Python calculator program execution output" class="project-image" loading="lazy" />
+              </div>
+            </article>
+
+            <article class="resume-item project-card light-card reveal" data-delay="540">
+              <span class="item-label">Systems Project</span>
+              <h4>Elevator Request Management System</h4>
+              <p>Designed and simulated an automated elevator dispatching algorithm in C++, demonstrating object-oriented principles, scheduling logic, and state management.</p>
+              <div class="project-image-grid">
+                <img src="images/pdf-extract/page_6_1.png" alt="Elevator dispatch simulation architecture" class="project-image" loading="lazy" />
+                <img src="images/pdf-extract/page_6_2.png" alt="Elevator dispatch system execution trace" class="project-image" loading="lazy" />
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">Wiysanyuy Carlos</a>
+          <p>Junior Video Editor &amp; Computer Engineering Student creating engaging digital stories and functional software.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Connect</h5>
+          <div class="footer-social-list">
+            <a href="https://wa.me/237677138668" target="_blank" rel="noreferrer">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.03-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.78 2.71 4.3 3.8.6.26 1.07.41 1.44.53.61.19 1.16.17 1.6.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.28Z"/></svg>
+              <span>+237 677 138 668</span>
+            </a>
+            <a href="mailto:wiysanyuycarlos@gmail.com">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>wiysanyuycarlos@gmail.com</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Wiysanyuy Carlos Mburinyuy. All rights reserved.</p>
+        <p>Built for impact &bull; Bamenda, Cameroon</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

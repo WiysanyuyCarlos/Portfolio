@@ -1,0 +1,18 @@
+# Local video assets can be large and should not be pushed to GitHub
+/videos/
+
+# Ignore video files if they are added outside the videos directory
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+
+# Python virtual environment
+.venv/
+
+# Local/editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
