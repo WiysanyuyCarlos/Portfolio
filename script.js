@@ -128,7 +128,8 @@ mediaCards.forEach((card) => {
     // If already playing inline, do nothing
     if (previewWrap.classList.contains('playing')) return;
 
-    const src = card.dataset.src;
+    const previewVideo = previewWrap.querySelector('video');
+    const src = previewVideo?.currentSrc || card.dataset.src;
     if (!src) return;
 
     // Mark as playing — hides play overlay via CSS
@@ -139,6 +140,7 @@ mediaCards.forEach((card) => {
     const videoEl = document.createElement('video');
     videoEl.className = 'inline-video-player';
     videoEl.controls = true;
+    videoEl.muted = true;
     videoEl.autoplay = true;
     videoEl.setAttribute('playsinline', '');
     videoEl.setAttribute('preload', 'auto');
