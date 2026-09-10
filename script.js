@@ -177,21 +177,18 @@ if (contactForm) {
       return;
     }
 
-    if (submitBtn) {
-      submitBtn.disabled = true;
-      submitBtn.innerHTML = '<span>Sending...</span>';
-    }
+    const emailBody = [
+      `Name: ${name}`,
+      `Reply email: ${email}`,
+      '',
+      message
+    ].join('\n');
+    const mailtoUrl = `mailto:wiysanyuycarlos@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(emailBody)}`;
 
-    setTimeout(() => {
-      if (formStatus) {
-        formStatus.className = 'form-status success';
-        formStatus.textContent = `Thank you, ${name}! Your message has been sent. You can also reach out directly via WhatsApp for faster response.`;
-      }
-      contactForm.reset();
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = '<span>Send Message</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>';
-      }
-    }, 600);
+    window.location.href = mailtoUrl;
+    if (formStatus) {
+      formStatus.className = 'form-status success';
+      formStatus.textContent = 'Your email app is opening with the message ready to send.';
+    }
   });
 }
