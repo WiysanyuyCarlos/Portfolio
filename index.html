@@ -1,212 +1,240 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Wiysanyuy Carlos Mburinyuy - Junior Video Editor & Computer Engineering Student. Specializing in short-form video editing, visual storytelling, and software development." />
-  <meta property="og:title" content="Wiysanyuy Carlos | Video Editor & Computer Engineer" />
-  <meta property="og:description" content="Transforming raw footage into engaging digital stories and building practical software solutions." />
-  <meta property="og:type" content="website" />
-  <title>Wiysanyuy Carlos | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
-  <script defer src="script.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wiysanyuy Carlos | Web developer and video editor</title>
+<meta name="description" content="Web apps and video edits by Wiysanyuy Carlos, a computer engineering student in Cameroon.">
+<meta property="og:title" content="Wiysanyuy Carlos | Web developer and video editor">
+<meta property="og:description" content="See my web projects and video edits.">
+<meta property="og:image" content="https://wiysanyuycarlosportfolio.netlify.app/images/file_00000000049c71fda9df7e182a938377.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232f46d0'/><text x='16' y='21' font-size='14' font-family='sans-serif' text-anchor='middle' fill='white'>WC</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef0f5;--panel:#fff;--ink:#171b2e;--dim:#4f556d;--blue:#2f46d0;--on:#fff;--line:#d3d7e5;--amber:#ffb020;--stage:#10132a}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121527;--panel:#1d2238;--ink:#eef0fa;--dim:#b3b9d3;--blue:#9dadff;--on:#10142a;--line:#333a59;--stage:#080a15}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.55 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,5vw,4.25rem);font-weight:800}
+h2{font-size:clamp(1.8rem,4vw,2.75rem);margin-bottom:1.5rem}
+h3{font-size:1.3rem}
+a{color:var(--blue)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:74rem;margin:auto;padding:0 1.25rem}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center}
+.home{margin-right:auto;padding-left:0!important}
+nav a[aria-current]{box-shadow:inset 0 -3px var(--blue)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:.5rem;z-index:3;padding:.75rem 1rem;background:var(--panel)}
+.photo{width:100%;max-width:23rem;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:20px;justify-self:center;background:var(--panel)}
+.doors{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));padding-top:5rem}
+.doors a{overflow:hidden;border-radius:20px;background:var(--panel);color:var(--ink);text-decoration:none}
+.doors img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;background:var(--stage)}
+.doors div{padding:1.25rem}
+.doors h2{margin:0 0 .4rem}
+.page-head{padding-top:3rem}
+#reel video{display:block;width:100%;max-height:80vh;border-radius:20px;background:var(--stage)}
+.stack{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin:2.5rem 0}
+dt{font-weight:600}
+dd{color:var(--dim)}
+nav a{display:inline-flex;align-items:center;min-height:48px;padding:0 .6rem;color:var(--ink);font-weight:600;text-decoration:none}
+.hero{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));align-items:center;padding-top:2rem}
+.intro{color:var(--dim);font-size:1.2rem;margin:1.25rem 0 1.75rem;max-width:34rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 1.4rem;border-radius:999px;border:1px solid var(--blue);background:var(--blue);color:var(--on);font-weight:600;text-decoration:none}
+.btn.alt{background:none;color:var(--ink);border-color:var(--line)}
+.stage{position:relative;overflow:hidden;border-radius:20px;background:var(--stage);height:min(66vh,34rem);min-height:20rem}
+.blur{position:absolute;inset:-2rem;background:center/cover;filter:blur(28px) brightness(.55)}
+#player{position:relative;width:100%;height:100%}
+#err{position:absolute;inset:1rem 1rem auto;padding:.75rem 1rem;border-radius:12px;background:var(--panel)}
+#err[hidden]{display:none}
+.caption{padding-top:.75rem;min-height:4.5rem}
+.caption p{color:var(--dim)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0 .75rem}
+.filters button{min-height:44px;padding:0 1.1rem;border-radius:999px;border:1px solid var(--line);background:none;font-weight:600}
+.filters [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.track{display:flex;gap:.75rem;overflow-x:auto;scroll-snap-type:x proximity;padding:.4rem .4rem 1rem}
+.clip{flex:0 0 11rem;scroll-snap-align:start;background:none;border:0;padding:0;text-align:left;line-height:1.25;font-weight:600}
+.frame{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;border-radius:12px;background:var(--stage);margin-bottom:.5rem}
+.frame img,.frame video{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.clip[aria-pressed=true] .frame{outline:3px solid var(--blue);outline-offset:2px}
+.head{position:absolute;left:0;bottom:0;width:100%;height:5px;background:var(--amber);transform:scaleX(0);transform-origin:left}
+section{padding-top:6rem}
+.work{display:grid;gap:1.25rem;grid-template-columns:repeat(6,1fr)}
+.card{grid-column:span 2;overflow:hidden;border-radius:20px;background:var(--panel)}
+.card:nth-child(-n+2){grid-column:span 3}
+.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--line)}
+.card div{padding:1.25rem}
+.card p{color:var(--dim);margin-top:.4rem}
+@media(max-width:52rem){.work .card{grid-column:1/-1}}
+.log{list-style:none;padding:0}
+.log li{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.25rem 2rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+.log span{color:var(--dim)}
+.tools{margin-top:1.5rem}
+footer{margin:6rem 0 2rem;padding:clamp(1.75rem,5vw,4rem);border-radius:24px;background:var(--blue);color:var(--on)}
+footer p{margin-bottom:1.5rem}
+footer a{color:var(--on)}
+footer .btn{background:var(--on);color:var(--blue);border-color:var(--on)}
+footer :focus-visible{outline-color:var(--on)}
+footer .actions{align-items:center;gap:1rem}
+.social{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.5rem}
+.social a{padding:.6rem 0}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand">Wiysanyuy Carlos</a>
-      <nav class="main-nav">
-        <a href="index.html" class="nav-link active">Home</a>
-        <a href="portfolio.html" class="nav-link">Portfolio</a>
-        <a href="contact.html" class="nav-link">Contact</a>
-      </nav>
-      <button class="nav-toggle" aria-label="Open navigation">☰</button>
-    </div>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div class="wrap"><a class="home" href="#home">Wiysanyuy Carlos</a><a href="#web">Web</a><a href="#video">Video</a><a href="#contact">Contact</a></div></nav>
+<main class="wrap" id="main">
+<div data-page="home">
+<div class="hero">
+<header>
+<h1>I build web apps and edit videos.</h1>
+<p class="intro">I’m Wiysanyuy Carlos Mburinyuy, a computer engineering student at the University of Bamenda, Cameroon, and a junior video editor.</p>
+<div class="actions"><a class="btn" href="#web">See my web projects</a><a class="btn" href="#video">Watch my edits</a><a class="btn alt" href="https://wiysanyuycarlosportfolio.netlify.app/Wiysanyuy%20Carlos%20CV.pdf">Download my CV</a></div>
+</header>
+<img class="photo" src="https://wiysanyuycarlosportfolio.netlify.app/images/file_00000000049c71fda9df7e182a938377.png" alt="Wiysanyuy Carlos" onerror="this.remove()">
+</div>
+<section id="reel" hidden>
+<h2>My showreel</h2>
+<video id="showreel" controls playsinline preload="metadata" aria-label="30 second showreel of my video editing and web development"></video>
+</section>
+<div class="doors">
+<a href="#web"><img src="https://wiysanyuycarlosportfolio.netlify.app/images/culturepass-douala.png" alt=""><div><h2>Web development</h2><p>Web apps with Python, Flask, JavaScript and MySQL.</p></div></a>
+<a href="#video"><img src="https://res.cloudinary.com/cxaf8jbu/video/upload/so_1,w_800,h_450,c_fill/v1788964075/conference_edit.jpg" alt=""><div><h2>Video editing</h2><p>Promo, social, cinematic and anime edits.</p></div></a>
+</div>
+<section>
+<h2>Experience and study</h2>
+<ul class="log">
+<li><b>Python backend intern, CodingHQ</b><span>Douala, July to August 2026</span></li>
+<li><b>IT support and web intern, Clings-Tech</b><span>August to September 2025</span></li>
+<li><b>Freelance video editor</b><span>Promotional videos for businesses</span></li>
+<li><b>B.Eng. Computer Engineering</b><span>University of Bamenda, expected 2028</span></li>
+</ul>
+</section>
+</div>
+<div data-page="video" hidden>
+<div class="hero" id="edits">
+<header>
+<h1>Video editing</h1>
+<p class="intro">I edit short-form videos and business promos in DaVinci Resolve, After Effects and CapCut: cuts, color, sound and captions.</p>
+<div class="actions"><a class="btn wa" href="https://wa.me/237677138668">Message me about an edit</a></div>
+</header>
+<div>
+<div class="stage"><div class="blur" id="blur"></div><video id="player" controls playsinline aria-label="Selected edit"></video><p id="err" role="alert" hidden>This video didn’t load. <a id="open">Open the video file</a></p></div>
+<div class="caption" aria-live="polite"><h3 id="title"></h3><p id="desc"></p></div>
+</div>
+</div>
+<div class="filters" role="group" aria-label="Filter edits"><button type="button" data-f="" aria-pressed="true">All edits</button><button type="button" data-f="promo" aria-pressed="false">Promo and social</button><button type="button" data-f="story" aria-pressed="false">Cinematic</button><button type="button" data-f="anime" aria-pressed="false">Anime</button></div>
+<div class="track" id="track" role="group" aria-label="Choose an edit"></div>
+<noscript><p>Turn on JavaScript to watch the edits.</p></noscript>
 
-  <main>
-    <section class="hero section-bg reveal" id="home-hero" data-delay="80">
-      <div class="bubble-wrap" aria-hidden="true">
-        <span class="bubble bubble-1"></span>
-        <span class="bubble bubble-2"></span>
-        <span class="bubble bubble-3"></span>
-        <span class="bubble bubble-4"></span>
-        <span class="bubble bubble-5"></span>
-      </div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal" data-delay="140">
-          <p class="eyebrow">Hi, I’m</p>
-          <h1>Wiysanyuy Carlos Mburinyuy</h1>
-          <p>
-            Junior Video Editor &amp; Computer Engineering student at the University of Bamenda.
-            I transform raw footage into captivating digital stories and build practical, real-world software solutions.
-          </p>
-          <div class="hero-actions">
-            <a href="portfolio.html" class="btn btn-primary">
-              View My Work
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-            <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
-          </div>
-        </div>
-        <div class="hero-image reveal" data-delay="240">
-          <div class="hero-card profile-card">
-              <img src="images/file_00000000049c71fda9df7e182a938377.png" alt="Profile photo of Wiysanyuy Carlos" class="profile-image reveal" data-delay="320" />
-              <p class="highlight">Junior Video Editor &bull; Computer Engineering Student</p>
-              <p>University of Bamenda &bull; Class of 2028</p>
-              <div class="social-links">
-                <a href="https://linkedin.com/in/wiysanyuy-carlos-a83551316" target="_blank" rel="noreferrer" class="linkedin" aria-label="LinkedIn">
-                  <svg class="social-icon" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c.97 0 1.76-.79 1.76-1.76a1.76 1.76 0 1 0-3.52 0c0 .97.79 1.76 1.76 1.76m1.4 9.74v-8.37H5.06v8.37h2.8Z"/></svg>
-                  <span>LinkedIn</span>
-                </a>
-                <a href="https://youtube.com/@skynetgames-q9o" target="_blank" rel="noreferrer" class="youtube" aria-label="YouTube">
-                  <svg class="social-icon" viewBox="0 0 24 24"><path d="m10 15 5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73Z"/></svg>
-                  <span>YouTube</span>
-                </a>
-                <a href="https://github.com/WiysanyuyCarlos" target="_blank" rel="noreferrer" class="github" aria-label="GitHub">
-                  <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/></svg>
-                  <span>GitHub</span>
-                </a>
-                <a href="https://tiktok.com/@invader2.9" target="_blank" rel="noreferrer" class="tiktok" aria-label="TikTok">
-                  <svg class="social-icon" viewBox="0 0 24 24"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 2.6-2.6c.33 0 .64.06.94.16V9.61a5.69 5.69 0 0 0-.94-.08 5.694 5.694 0 0 0-5.7 5.69A5.7 5.7 0 0 0 9.86 21a5.7 5.7 0 0 0 5.7-5.7V8.71a7.41 7.41 0 0 0 4.77 1.74V7.36c-1.33 0-2.61-.53-3.73-1.54Z"/></svg>
-                  <span>TikTok</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-    </section>
+</div>
+<div data-page="web" hidden>
+<header class="page-head">
+<h1>Web development</h1>
+<p class="intro">I build web apps, from the pages people use to the server and database behind them.</p>
+<div class="actions"><a class="btn wa" href="https://wa.me/237677138668">Message me about a website</a><a class="btn alt" href="https://github.com/WiysanyuyCarlos">See my code on GitHub</a></div>
+</header>
+<dl class="stack">
+<div><dt>Front end</dt><dd>HTML, CSS, JavaScript</dd></div>
+<div><dt>Back end</dt><dd>Python, Flask, REST APIs</dd></div>
+<div><dt>Data</dt><dd>MySQL, XAMPP</dd></div>
+<div><dt>Also</dt><dd>C and C++, object-oriented design, Git and GitHub</dd></div>
+</dl>
+<h2>Things I’ve built</h2>
+<div class="work" id="work"></div>
+</div>
 
-    <!-- What I Do Section -->
-    <section class="section-light reveal" data-delay="180">
-      <div class="container">
-        <div class="section-heading reveal" data-delay="220">
-          <p class="eyebrow">Expertise</p>
-          <h2>What I Bring to the Table</h2>
-          <p>Bridging creative digital media with engineering rigor to deliver modern, impactful experiences.</p>
-        </div>
-        <div class="what-i-do-grid reveal" data-delay="280">
-          <div class="what-i-do-card video">
-            <span class="card-icon" aria-hidden="true">🎬</span>
-            <h3>Video Editing &amp; Content Creation</h3>
-            <p>
-              Transforming concepts and raw footage into high-retention short-form and long-form videos.
-              Specializing in viral TikTok &amp; YouTube pacing, sound design, color grading, motion graphics, and narrative flow.
-            </p>
-          </div>
-          <div class="what-i-do-card software">
-            <span class="card-icon" aria-hidden="true">💻</span>
-            <h3>Software &amp; Web Development</h3>
-            <p>
-              Engineering clean, functional web applications and backend systems. Creator of CulturePass Douala and FestivalFinder, with expertise across Python, Flask REST APIs, C/C++, JavaScript, and relational databases.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="intro section-dark reveal" data-delay="200">
-      <div class="container">
-        <div class="section-heading reveal" data-delay="240">
-          <p class="eyebrow">About Me</p>
-          <h2>Who I Am</h2>
-        </div>
-        <div class="about-grid reveal" data-delay="300">
-          <p>
-            I am a motivated Computer Engineering student at the University of Bamenda and a passionate Junior Video Editor.
-            I specialize in creating social media-ready short-form videos, promotional business media, and strategic edits for TikTok and YouTube that capture and retain attention.
-          </p>
-          <p>
-            My work blends creative storytelling, color grading, dynamic subtitles, and software-first problem-solving.
-            Whether crafting viral visual moments or programming web systems, I focus on measurable impact and clean execution.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills & Tools Section -->
-    <section class="skills-section reveal" data-delay="200">
-      <div class="container">
-        <div class="section-heading reveal" data-delay="240">
-          <p class="eyebrow">Tech Stack &amp; Tools</p>
-          <h2>Skills &amp; Capabilities</h2>
-          <p>The specialized tools and technologies I use to build and create.</p>
-        </div>
-        <div class="skills-categories reveal" data-delay="300">
-          <div class="skill-category">
-            <h4>Video Editing &amp; Post-Production</h4>
-            <div class="skill-chips">
-              <span class="skill-chip video-tool">DaVinci Resolve</span>
-              <span class="skill-chip video-tool">Adobe After Effects</span>
-              <span class="skill-chip video-tool">CapCut</span>
-              <span class="skill-chip video-tool">Color Grading</span>
-              <span class="skill-chip video-tool">Sound Design</span>
-              <span class="skill-chip video-tool">Pacing &amp; Retention</span>
-              <span class="skill-chip video-tool">Dynamic Captions</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <h4>Programming Languages</h4>
-            <div class="skill-chips">
-              <span class="skill-chip lang">Python</span>
-              <span class="skill-chip lang">C / C++</span>
-              <span class="skill-chip lang">JavaScript</span>
-              <span class="skill-chip lang">HTML5 / CSS3</span>
-            </div>
-          </div>
-          <div class="skill-category">
-            <h4>Databases &amp; Systems</h4>
-            <div class="skill-chips">
-              <span class="skill-chip db-tool">MySQL</span>
-              <span class="skill-chip db-tool">XAMPP</span>
-              <span class="skill-chip db-tool">Git &amp; GitHub</span>
-              <span class="skill-chip db-tool">OOP</span>
-              <span class="skill-chip db-tool">Embedded Systems</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="brand">Wiysanyuy Carlos</a>
-          <p>Junior Video Editor &amp; Computer Engineering Student creating engaging digital stories and functional software.</p>
-        </div>
-        <div class="footer-col">
-          <h5>Navigation</h5>
-          <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h5>Connect</h5>
-          <div class="footer-social-list">
-            <a href="https://wa.me/237677138668" target="_blank" rel="noreferrer">
-              <svg class="social-icon" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.03-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.78 2.71 4.3 3.8.6.26 1.07.41 1.44.53.61.19 1.16.17 1.6.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.28Z"/></svg>
-              <span>+237 677 138 668</span>
-            </a>
-            <a href="mailto:wiysanyuycarlos@gmail.com">
-              <svg class="social-icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-              <span>wiysanyuycarlos@gmail.com</span>
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="current-year">2026</span> Wiysanyuy Carlos Mburinyuy. All rights reserved.</p>
-        <p>Built for impact &bull; Bamenda, Cameroon</p>
-      </div>
-    </div>
-  </footer>
+<footer id="contact">
+<h2 id="ask">Have a website or a video in mind?</h2>
+<p id="brief">Tell me what you need and your deadline.</p>
+<div class="actions"><a class="btn wa" href="https://wa.me/237677138668">WhatsApp +237 677 138 668</a><a href="mailto:wiysanyuycarlos@gmail.com">wiysanyuycarlos@gmail.com</a></div>
+<div class="social"><a href="https://youtube.com/@skynetgames-q9o">YouTube</a><a href="https://tiktok.com/@invader2.9">TikTok</a><a href="https://linkedin.com/in/wiysanyuy-carlos-a83551316">LinkedIn</a></div>
+</footer>
+</main>
+<script>
+const S="https://wiysanyuycarlosportfolio.netlify.app/",C="https://res.cloudinary.com/cxaf8jbu/video/upload/";
+const clips=[
+["Conference Promo Reel","promo","v1788964075/conference_edit","A fast vertical recap with live venue cuts."],
+["Fiverr Intro","promo","v1788964371/fiverr_intro_video","A short intro presenting my freelance services."],
+["Correction Edit","promo","v1788964567/correction_fixed","Clean wipes, sound design and a clear story arc."],
+["Social Creator Reel","promo",S+"videos/lidi.mp4","A vertical creator edit with seamless cuts and mastered audio."],
+["Aquaman & Manta","story","v1788964289/aqua","Dramatic contrast, color grading and heavy sound effects."],
+["Vinland","story","v1788964073/vinland_edit","A slower, emotional character study."],
+["Bleach","anime","v1788964476/Bleach_edit","Sword clashes timed to the audio."],
+["Aniplex","anime","v1788964181/aniplex_edit","Sharp beat syncing and vivid color."],
+["Fire Force","anime","v1788964247/fire_force_edit","Rhythmic impact cuts and heavy bass."]];
+const work=[
+["CulturePass Douala","culturepass-douala.png","A portal for discovering Cameroonian festivals and places to stay, with digital passes secured by QR codes."],
+["FestivalFinder","festivalfinder-backend.png","Event discovery and ticketing with a Flask backend, a REST API and simulated payments."],
+["Farm to Market","pdf-extract/page_4_2.png","A marketplace connecting farmers with buyers, built with HTML, CSS, JavaScript and MySQL."],
+["Elevator request management","pdf-extract/page_6_1.png","A C++ simulation of how an elevator schedules and serves requests."],
+["Modular calculator","pdf-extract/page_5_2.png","A command-line calculator in Python with clear error handling."]];
+const $=id=>document.getElementById(id),v=$("player");
+const remote=s=>s.startsWith("http");
+const url=s=>remote(s)?s:C+s+".mp4";
+const still=(s,t="")=>C+"so_1"+t+"/"+s+".jpg";
+let cur=0;
+$("work").innerHTML=work.map(([n,img,d])=>`<article class="card"><img src="${S}images/${img}" alt="Screenshot of ${n}" loading="lazy"><div><h3>${n}</h3><p>${d}</p></div></article>`).join("");
+const btns=clips.map(([name,,src],i)=>{
+  const b=document.createElement("button");
+  b.type="button";b.className="clip";
+  const media=remote(src)?`<video src="${src}#t=1" muted playsinline preload="metadata" tabindex="-1" aria-hidden="true"></video>`:`<img src="${still(src,",w_360,h_270,c_fill")}" alt="" loading="lazy" onerror="this.remove()">`;
+  b.innerHTML=`<span class="frame">${media}<span class="head"></span></span>${name}`;
+  b.querySelector("video")?.addEventListener("error",()=>b.style.display="none");
+  b.onclick=()=>{show(i,true);v.scrollIntoView({block:"nearest"})};
+  $("track").append(b);
+  return b;
+});
+function show(i,play){
+  const [name,,src,text]=clips[i],p=remote(src)?"":still(src);
+  cur=i;
+  $("err").hidden=true;
+  v.preload=remote(src)?"metadata":"none";
+  v.poster=p;
+  v.src=url(src)+(remote(src)&&!play?"#t=1":"");
+  $("blur").style.backgroundImage=p?`url("${p}")`:"none";
+  $("title").textContent=name;$("desc").textContent=text;$("open").href=url(src);
+  btns.forEach((b,n)=>{b.setAttribute("aria-pressed",n===i);b.querySelector(".head").style.transform="scaleX(0)"});
+  if(play)v.play().catch(()=>{});
+}
+v.ontimeupdate=()=>btns[cur].querySelector(".head").style.transform=`scaleX(${v.currentTime/v.duration||0})`;
+v.onerror=()=>$("err").hidden=false;
+const filters=[...document.querySelectorAll(".filters button")];
+filters.forEach(f=>f.onclick=()=>{
+  filters.forEach(x=>x.setAttribute("aria-pressed",x===f));
+  btns.forEach((b,n)=>b.hidden=!!f.dataset.f&&clips[n][1]!==f.dataset.f);
+  if(btns[cur].hidden)show(btns.findIndex(b=>!b.hidden));
+  $("track").scrollLeft=0;
+});
+show(0);
+const pages={
+home:["Wiysanyuy Carlos | Web developer and video editor","Have a website or a video in mind?","Tell me what you need and your deadline.","a project"],
+web:["Web development | Wiysanyuy Carlos","Need a website or web app?","Tell me what it should do, who will use it and your deadline.","a website"],
+video:["Video editing | Wiysanyuy Carlos","Have footage that needs an edit?","Send me the clips, where you’ll post them and your deadline.","a video edit"]};
+function route(){
+  const h=location.hash.slice(1);
+  if(h==="contact"||h==="main")return;
+  const p=Object.hasOwn(pages,h)?h:"home",[title,ask,brief,topic]=pages[p];
+  document.querySelectorAll("[data-page]").forEach(e=>e.hidden=e.dataset.page!==p);
+  document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+p?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  document.title=title;$("ask").textContent=ask;$("brief").textContent=brief;
+  document.querySelectorAll(".wa").forEach(a=>a.href="https://wa.me/237677138668?text="+encodeURIComponent(`Hi Carlos, I’d like to talk about ${topic}.`));
+  if(p!=="video")v.pause();
+  if(p!=="home")$("showreel").pause();
+  scrollTo({top:0,behavior:"instant"});
+}
+addEventListener("hashchange",route);
+route();
+const reel=$("showreel"),shape=matchMedia("(max-width:700px)").matches?"vertical":"wide",R="https://wiysanyuycarlosportfolio.netlify.app/videos/showreel-"+shape;
+reel.onloadedmetadata=()=>$("reel").hidden=false;
+reel.poster=R+".jpg";
+reel.src=R+".mp4";
+</script>
 </body>
 </html>
