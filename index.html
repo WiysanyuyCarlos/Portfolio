@@ -71,7 +71,7 @@ section{padding-top:6rem}
 .card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--line)}
 .card div{padding:1.25rem}
 .card p{color:var(--dim);margin-top:.4rem}
-@media(max-width:52rem){.work .card{grid-column:1/-1}}
+@media(min-width:52.01rem){.work .card:first-child{grid-column:1/-1}.work .card:nth-child(3){grid-column:span 3}}@media(max-width:52rem){.work .card{grid-column:1/-1}}
 .log{list-style:none;padding:0}
 .log li{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.25rem 2rem;padding:1.1rem 0;border-top:1px solid var(--line)}
 .log span{color:var(--dim)}
@@ -155,6 +155,7 @@ footer .actions{align-items:center;gap:1rem}
 <p id="brief">Tell me what you need and your deadline.</p>
 <div class="actions"><a class="btn wa" href="https://wa.me/237677138668">WhatsApp +237 677 138 668</a><a href="mailto:wiysanyuycarlos@gmail.com">wiysanyuycarlos@gmail.com</a></div>
 <div class="social"><a href="https://youtube.com/@skynetgames-q9o">YouTube</a><a href="https://tiktok.com/@invader2.9">TikTok</a><a href="https://linkedin.com/in/wiysanyuy-carlos-a83551316">LinkedIn</a></div>
+<p class="credit" style="margin:1.5rem 0 0">This website was designed and built by Wiysanyuy Carlos.</p>
 </footer>
 </main>
 <script>
@@ -172,6 +173,7 @@ const clips=[
 ["Aniplex","anime","v1788964181/aniplex_edit","Sharp beat syncing and vivid color."],
 ["Fire Force","anime","v1788964247/fire_force_edit","Rhythmic impact cuts and heavy bass."]];
 const work=[
+["This portfolio website","portfolio-website.jpg","I designed and built this website with HTML, CSS and JavaScript. It brings my web projects and video edits together on phones and computers."],
 ["CulturePass Douala","culturepass-douala.png","A portal for discovering Cameroonian festivals and places to stay, with digital passes secured by QR codes."],
 ["FestivalFinder","festivalfinder-backend.png","Event discovery and ticketing with a Flask backend, a REST API and simulated payments."],
 ["Farm to Market","pdf-extract/page_4_2.png","A marketplace connecting farmers with buyers, built with HTML, CSS, JavaScript and MySQL."],
